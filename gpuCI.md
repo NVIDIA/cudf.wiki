@@ -14,7 +14,7 @@ For new pull requests (PRs) and pushes to master triggers jobs on the [gpuCI](ht
 
 Any push to master triggers a gpuCI job that builds and tests the current code, linking and showing the results as a build status icon on the README
 
-[![Build Status](http://18.191.94.64/buildStatus/icon?job=pygdf-master)](http://18.191.94.64/job/pygdf-master/)
+[![Build Status](http://18.191.94.64/buildStatus/icon?job=cudf-master)](http://18.191.94.64/job/cudf-master/)
 
 ### Open PR or Update PR
 
