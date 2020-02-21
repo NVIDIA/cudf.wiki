@@ -14,6 +14,7 @@ The following cuDF issues relate to groupby, and some or all of these need to be
 * [Allow access to groupby groups](https://github.com/rapidsai/cudf/issues/3082)
 * [Rolling groupby](https://github.com/rapidsai/cudf/issues/2789)
 * [Top N rows of group](https://github.com/rapidsai/cudf/issues/2592)
+* [`nunique` aggregation](https://github.com/rapidsai/cudf/issues/1974)
 
 ## GroupBy features checklist
 
@@ -46,6 +47,7 @@ The following cuDF issues relate to groupby, and some or all of these need to be
   - [ ] `nth()`
   - [ ] `min()`
   - [ ] `max()`
+  - [ ] `nunique()`
   - [ ] Any function that reduces a `Series` to a single value (e.g., `df.groupby('a').agg(lambda s: 1)`.
   - [ ] `agg()` interface
     - [ ] list
