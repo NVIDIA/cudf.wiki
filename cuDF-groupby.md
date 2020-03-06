@@ -71,4 +71,34 @@ The following cuDF issues relate to groupby, and some or all of these need to be
 
 ## What libcudf supports
 
-TODO
+Currently, `libcudf` supports the following aggregations:
+
+```
+COUNT_VALID
+COUNT_ALL
+SUM
+ARGMIN
+ARGMAX
+MIN
+MAX
+MEAN
+VARIANCE
+STD
+QUANTILE
+MEDIAN
+NUNIQUE
+NTH_ELEMENT
+```
+
+Only a subset of these aggregations are supported for string columns, namely:
+
+```
+COUNT_VALID
+COUNT_ALL
+ARGMIN
+ARGMAX
+MIN
+MAX
+NUNIQUE
+NTH_ELEMENT
+```
