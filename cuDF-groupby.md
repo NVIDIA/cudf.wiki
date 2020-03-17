@@ -18,40 +18,40 @@ The following cuDF issues relate to groupby, and some or all of these need to be
 
 ## GroupBy features checklist
 
-- [ ] **Grouping**
-  - [ ] A Python function, to be called on each of the axis labels.
-  - [ ] A list or NumPy array of the same length as the selected axis.
-  - [ ] A dict or Series, providing a label -> group name mapping.
-  - [ ] For DataFrame objects, a string indicating a column to be used to group. Of course df.groupby('A') is just syntactic sugar for df.groupby(df['A']), but it makes life simpler.
-  - [ ] For DataFrame objects, a string indicating an index level to be used to group.
-  - [ ] A list of any of the above things.
-- [ ] **GroupBy object**
-  - [ ] `sort=True/False`
+- **Grouping**
+  - [x] A Python function, to be called on each of the axis labels.
+  - [x] A list or NumPy array of the same length as the selected axis.
+  - [x] A dict or Series, providing a label -> group name mapping.
+  - [x] For DataFrame objects, a string indicating a column to be used to group. Of course df.groupby('A') is just syntactic sugar for df.groupby(df['A']), but it makes life simpler.
+  - [x] For DataFrame objects, a string indicating an index level to be used to group.
+  - [x] A list of any of the above things.
+- **GroupBy object**
+  - [x] `sort=True/False`
   - [ ] `GroupBy.groups`
-  - [ ] Grouping by levels using `levels` argument
-  - [ ] Grouping by a combination of levels and columns using a `Grouper` object
-  - [ ] Column selection in groupby, e.g., `df.groupby('A')['C']`
-  - [ ] Iterating through groups (`for name, group in df.groupby(..)`)
+  - [x] Grouping by levels using `levels` argument
+  - [x] Grouping by a combination of levels and columns using a `Grouper` object
+  - [x] Column selection in groupby, e.g., `df.groupby('A')['C']`
+  - [x] Iterating through groups (`for name, group in df.groupby(..)`)
   - [ ] Selecting a group (`df.groupby(...).get_group(...)`)
 - [ ] **Aggregation**
-  - [ ] `mean()`
-  - [ ] `sum()`
-  - [ ] `size()`
-  - [ ] `count()`
-  - [ ] `std()`
-  - [ ] `var()`
+  - [x] `mean()`
+  - [x] `sum()`
+  - [x] `size()`
+  - [x] `count()`
+  - [x] `std()`
+  - [x] `var()`
   - [ ] `sem()`
-  - [ ] `describe()`
+  - [x] `describe()`
   - [ ] `first()`
   - [ ] `last()`
-  - [ ] `nth()`
-  - [ ] `min()`
-  - [ ] `max()`
-  - [ ] `nunique()`
+  - [x] `nth()`
+  - [x] `min()`
+  - [x] `max()`
+  - [x] `nunique()`
   - [ ] Any function that reduces a `Series` to a single value (e.g., `df.groupby('a').agg(lambda s: 1)`.
-  - [ ] `agg()` interface
-    - [ ] list
-    - [ ] dict
+  - `agg()` interface
+    - [x] list
+    - [x] dict
     - [ ] Named aggregation to control output column names (`df.groupby('a').agg(min_height=('col_name', 'agg_func'))`)
 - [ ] **Transformation**
   - [ ] Transformation using `lambda` (`df.groupby('a').transform(lambda x: x - x.max())`)
@@ -62,16 +62,16 @@ The following cuDF issues relate to groupby, and some or all of these need to be
 - [ ] **Dispatching to instance methods**
 - [ ] **Apply**
 - [ ] **Other features**
-  - [ ] Exclusion of "nuisance" columns
+  - [x] Exclusion of "nuisance" columns
   - [ ] `observed` keyword for Categorical grouper
-  - [ ] `NA` and `NaT` group handling
-  - [ ] `Grouper` object
+  - [x] `NA` and `NaT` group handling
+  - [x] `Grouper` object
   - [ ] `head()` and `tail()`
   - [ ] `cumcount()`
 
 ## What libcudf supports
 
-Currently, `libcudf` supports the following aggregations:
+Currently, `libcudf` supports the following aggregations for groupby:
 
 ```
 COUNT_VALID
