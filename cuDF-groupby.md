@@ -7,14 +7,9 @@ This page documents the design and features of `groupby` in cuDF.
 The following cuDF issues relate to groupby and are presented in no particular order:
 
 * [Dask DataFrames groupby...apply](https://github.com/rapidsai/cudf/issues/3682)
-* [Groupby with as_index=False doesn't support multiple aggregation functions](https://github.com/rapidsai/cudf/issues/3737)
-* [Support apply_row's null-mask handling logic with groupby.apply_grouped UDFs](https://github.com/rapidsai/cudf/issues/3614)
 * [Rank](https://github.com/rapidsai/cudf/issues/3591)
-* [Documentation for groupby](https://github.com/rapidsai/cudf/issues/3321)
-* [Allow access to groupby groups](https://github.com/rapidsai/cudf/issues/3082)
 * [Rolling groupby](https://github.com/rapidsai/cudf/issues/2789)
 * [Top N rows of group](https://github.com/rapidsai/cudf/issues/2592)
-* [`nunique` aggregation](https://github.com/rapidsai/cudf/issues/1974)
 
 ## GroupBy features checklist
 
