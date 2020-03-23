@@ -4,7 +4,7 @@ This page documents the design and features of `groupby` in cuDF.
 
 ## Issues
 
-The following cuDF issues relate to groupby, and some or all of these need to be addressed as part of this design. These are presented in no particular order:
+The following cuDF issues relate to groupby and are presented in no particular order:
 
 * [Dask DataFrames groupby...apply](https://github.com/rapidsai/cudf/issues/3682)
 * [Groupby with as_index=False doesn't support multiple aggregation functions](https://github.com/rapidsai/cudf/issues/3737)
