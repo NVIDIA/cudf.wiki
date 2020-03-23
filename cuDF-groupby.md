@@ -11,7 +11,7 @@ The following cuDF issues relate to groupby and are presented in no particular o
 * [Rolling groupby](https://github.com/rapidsai/cudf/issues/2789)
 * [Top N rows of group](https://github.com/rapidsai/cudf/issues/2592)
 
-## GroupBy features checklist
+## GroupBy features
 
 - **Grouping**
   - [x] A Python function, to be called on each of the axis labels.
